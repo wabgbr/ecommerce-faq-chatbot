@@ -1,0 +1,22 @@
+# 购买数据原始文件（商业授权，不进公开仓库；处理产物 data/processed/ 随仓库分发）
+data/raw/
+
+# 报告文档（含姓名学号，单独提交给老师，不进公开仓库）
+docs/
+
+# PPT 作图工作文件（导出 PNG 到 results/figures/ 后不提交）
+figure.pptx
+~$*.pptx
+
+# 模型权重与缓存
+models/
+*.pt
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统文件
+Thumbs.db
+Desktop.ini
